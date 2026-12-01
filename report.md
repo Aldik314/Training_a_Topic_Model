@@ -1,8 +1,5 @@
 # Laboratory 1
 
-Name: Aidana
-Date: Kadyrbay
-
 ## 1. Decisions and prediction
 
 I chose 3 and 7 topics for comparison. From my initial analysis, I noticed several possible groups in the headlines, such as sports, IT and clickbait. However, some headlines were ambiguous and could belong to more than one group. Therefore, I wanted to compare two different numbers of topics and see which model creates more understandable and useful groups.
